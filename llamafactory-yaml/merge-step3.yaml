@@ -1,0 +1,11 @@
+### model
+model_name_or_path: /path/to/DomDec-BaseFT
+adapter_name_or_path: /path/to/models/DomDec-lora
+template: qwen
+finetuning_type: lora
+
+### export
+export_dir: /path/to/models/DomDec
+export_size: 4
+export_device: cuda
+export_legacy_format: false
